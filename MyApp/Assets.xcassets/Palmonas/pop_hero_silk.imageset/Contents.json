@@ -1,0 +1,6 @@
+{
+  "images" : [
+    { "filename" : "pop_hero_silk.jpg", "idiom" : "universal" }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 }
+}

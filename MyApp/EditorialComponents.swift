@@ -448,6 +448,8 @@ struct BrandMark: View {
 struct GlassIconButton: View {
     let systemName: String
     let label: String
+    /// The visible circle. Smaller sizes keep a 44pt tap target.
+    var size: CGFloat = 44
     var action: () -> Void = {}
 
     var body: some View {
@@ -455,9 +457,11 @@ struct GlassIconButton: View {
             Image(systemName: systemName)
                 .font(.system(size: 16, weight: .semibold))
                 .foregroundStyle(M.iconPrimary)
-                .frame(width: 44, height: 44)
+                .frame(width: size, height: size)
                 .contentShape(Circle())
                 .liquidGlass(in: Circle(), interactive: true, clear: true)
+                .frame(width: max(size, 44), height: max(size, 44))
+                .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .accessibilityLabel(label)

@@ -29,6 +29,27 @@
 		A10000000000000000000027 /* StapleStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000027 /* StapleStudioView.swift */; };
 		A10000000000000000000028 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000028 /* SearchView.swift */; };
 		A10000000000000000000029 /* StoresView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000029 /* StoresView.swift */; };
+		A1000000000000000000E002 /* ProfileSections.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000E002 /* ProfileSections.swift */; };
+		A1000000000000000000F201 /* PalmonasPOP.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F201 /* PalmonasPOP.swift */; };
+		A1000000000000000000F202 /* PalmonasPOPSteps.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F202 /* PalmonasPOPSteps.swift */; };
+		A1000000000000000000C014 /* CometVenue.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C014 /* CometVenue.swift */; };
+		A1000000000000000000C012 /* CometComic.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C012 /* CometComic.swift */; };
+		A1000000000000000000C013 /* CometPortal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C013 /* CometPortal.swift */; };
+		A1000000000000000000C001 /* CometDropConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C001 /* CometDropConfig.swift */; };
+		A1000000000000000000C002 /* CometDropSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C002 /* CometDropSchedule.swift */; };
+		A1000000000000000000C003 /* CometDropService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C003 /* CometDropService.swift */; };
+		A1000000000000000000C004 /* CometDropAnalytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C004 /* CometDropAnalytics.swift */; };
+		A1000000000000000000C005 /* CometDropStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C005 /* CometDropStore.swift */; };
+		A1000000000000000000C006 /* CometDropComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C006 /* CometDropComponents.swift */; };
+		A1000000000000000000C007 /* CometDropLanding.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C007 /* CometDropLanding.swift */; };
+		A1000000000000000000C008 /* CometDropBoxes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C008 /* CometDropBoxes.swift */; };
+		A1000000000000000000C009 /* CometDropPDP.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C009 /* CometDropPDP.swift */; };
+		A1000000000000000000C010 /* CometDropPass.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C010 /* CometDropPass.swift */; };
+		A1000000000000000000F203 /* PalmonasPOPCampaign.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F203 /* PalmonasPOPCampaign.swift */; };
+		A1000000000000000000E001 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000E001 /* ProfileView.swift */; };
+		A1000000000000000000F101 /* YearOutStory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F101 /* YearOutStory.swift */; };
+		A1000000000000000000F102 /* YearOutGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F102 /* YearOutGameView.swift */; };
+		A1000000000000000000F103 /* YearOutGame.html in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F103 /* YearOutGame.html */; };
 		A10000000000000000000030 /* BeVietnamPro-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000030 /* BeVietnamPro-Regular.ttf */; };
 		A100000000000000000001C6 /* BeVietnamPro-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A200000000000000000001C6 /* BeVietnamPro-Italic.ttf */; };
 		A10000000000000000000031 /* BeVietnamPro-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000031 /* BeVietnamPro-Medium.ttf */; };
@@ -36,6 +57,9 @@
 		A10000000000000000000033 /* BeVietnamPro-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000033 /* BeVietnamPro-Bold.ttf */; };
 		A10000000000000000000034 /* BeVietnamPro-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000034 /* BeVietnamPro-ExtraBold.ttf */; };
 		A10000000000000000000035 /* Anton-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000035 /* Anton-Regular.ttf */; };
+		A1000000000000000000D101 /* OdibeeSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000D101 /* OdibeeSans-Regular.ttf */; };
+		A1000000000000000000D202 /* Philosopher-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000D202 /* Philosopher-Italic.ttf */; };
+		A1000000000000000000D201 /* Philosopher-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000D201 /* Philosopher-Regular.ttf */; };
 		A10000000000000000000036 /* DMSerifDisplay-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000036 /* DMSerifDisplay-Italic.ttf */; };
 		A10000000000000000000038 /* PlayfairDisplay.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000038 /* PlayfairDisplay.ttf */; };
 		A10000000000000000000039 /* PlayfairDisplay-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000039 /* PlayfairDisplay-Italic.ttf */; };
@@ -75,6 +99,13 @@
 		A100000000000000000001B2 /* spdp_discount.gif in Resources */ = {isa = PBXBuildFile; fileRef = A200000000000000000001B2 /* spdp_discount.gif */; };
 		B10000000000000000000001 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = B40000000000000000000001 /* Lottie */; };
 		B10000000000000000000002 /* tick.json in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* tick.json */; };
+		A1000000000000000000D001 /* doctor-doom-box.glb in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000D001 /* doctor-doom-box.glb */; };
+		A1000000000000000000D002 /* black-panther-box.glb in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000D002 /* black-panther-box.glb */; };
+		A1000000000000000000D003 /* loki-box.glb in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000D003 /* loki-box.glb */; };
+		A1000000000000000000D004 /* thor-box.glb in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000D004 /* thor-box.glb */; };
+		A1000000000000000000D005 /* magneto-box.glb in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000D005 /* magneto-box.glb */; };
+		A1000000000000000000D006 /* fantastic-four-box.glb in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000D006 /* fantastic-four-box.glb */; };
+		A1000000000000000000C011 /* CometDrop3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000C011 /* CometDrop3D.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -101,6 +132,27 @@
 		A20000000000000000000027 /* StapleStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StapleStudioView.swift; sourceTree = "<group>"; };
 		A20000000000000000000028 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
 		A20000000000000000000029 /* StoresView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoresView.swift; sourceTree = "<group>"; };
+		A2000000000000000000E002 /* ProfileSections.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSections.swift; sourceTree = "<group>"; };
+		A2000000000000000000F201 /* PalmonasPOP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalmonasPOP.swift; sourceTree = "<group>"; };
+		A2000000000000000000F202 /* PalmonasPOPSteps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalmonasPOPSteps.swift; sourceTree = "<group>"; };
+		A2000000000000000000C014 /* CometVenue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometVenue.swift; sourceTree = "<group>"; };
+		A2000000000000000000C012 /* CometComic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometComic.swift; sourceTree = "<group>"; };
+		A2000000000000000000C013 /* CometPortal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometPortal.swift; sourceTree = "<group>"; };
+		A2000000000000000000C001 /* CometDropConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropConfig.swift; sourceTree = "<group>"; };
+		A2000000000000000000C002 /* CometDropSchedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropSchedule.swift; sourceTree = "<group>"; };
+		A2000000000000000000C003 /* CometDropService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropService.swift; sourceTree = "<group>"; };
+		A2000000000000000000C004 /* CometDropAnalytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropAnalytics.swift; sourceTree = "<group>"; };
+		A2000000000000000000C005 /* CometDropStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropStore.swift; sourceTree = "<group>"; };
+		A2000000000000000000C006 /* CometDropComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropComponents.swift; sourceTree = "<group>"; };
+		A2000000000000000000C007 /* CometDropLanding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropLanding.swift; sourceTree = "<group>"; };
+		A2000000000000000000C008 /* CometDropBoxes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropBoxes.swift; sourceTree = "<group>"; };
+		A2000000000000000000C009 /* CometDropPDP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropPDP.swift; sourceTree = "<group>"; };
+		A2000000000000000000C010 /* CometDropPass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDropPass.swift; sourceTree = "<group>"; };
+		A2000000000000000000F203 /* PalmonasPOPCampaign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalmonasPOPCampaign.swift; sourceTree = "<group>"; };
+		A2000000000000000000E001 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A2000000000000000000F101 /* YearOutStory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YearOutStory.swift; sourceTree = "<group>"; };
+		A2000000000000000000F102 /* YearOutGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YearOutGameView.swift; sourceTree = "<group>"; };
+		A2000000000000000000F103 /* YearOutGame.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = YearOutGame.html; sourceTree = "<group>"; };
 		A20000000000000000000030 /* BeVietnamPro-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BeVietnamPro-Regular.ttf"; sourceTree = "<group>"; };
 		A200000000000000000001C6 /* BeVietnamPro-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BeVietnamPro-Italic.ttf"; sourceTree = "<group>"; };
 		A20000000000000000000031 /* BeVietnamPro-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BeVietnamPro-Medium.ttf"; sourceTree = "<group>"; };
@@ -108,6 +160,9 @@
 		A20000000000000000000033 /* BeVietnamPro-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BeVietnamPro-Bold.ttf"; sourceTree = "<group>"; };
 		A20000000000000000000034 /* BeVietnamPro-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BeVietnamPro-ExtraBold.ttf"; sourceTree = "<group>"; };
 		A20000000000000000000035 /* Anton-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Anton-Regular.ttf"; sourceTree = "<group>"; };
+		A2000000000000000000D101 /* OdibeeSans-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "OdibeeSans-Regular.ttf"; sourceTree = "<group>"; };
+		A2000000000000000000D202 /* Philosopher-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Philosopher-Italic.ttf"; sourceTree = "<group>"; };
+		A2000000000000000000D201 /* Philosopher-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Philosopher-Regular.ttf"; sourceTree = "<group>"; };
 		A20000000000000000000036 /* DMSerifDisplay-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "DMSerifDisplay-Italic.ttf"; sourceTree = "<group>"; };
 		A20000000000000000000038 /* PlayfairDisplay.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = PlayfairDisplay.ttf; sourceTree = "<group>"; };
 		A20000000000000000000039 /* PlayfairDisplay-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PlayfairDisplay-Italic.ttf"; sourceTree = "<group>"; };
@@ -146,6 +201,13 @@
 		A200000000000000000001D3 /* MallDiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MallDiscoveryView.swift; sourceTree = "<group>"; };
 		A200000000000000000001B2 /* spdp_discount.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spdp_discount.gif; sourceTree = "<group>"; };
 		B20000000000000000000002 /* tick.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tick.json; sourceTree = "<group>"; };
+		A2000000000000000000D001 /* doctor-doom-box.glb */ = {isa = PBXFileReference; lastKnownFileType = file; path = CometModels/doctor-doom-box.glb; sourceTree = "<group>"; };
+		A2000000000000000000D002 /* black-panther-box.glb */ = {isa = PBXFileReference; lastKnownFileType = file; path = CometModels/black-panther-box.glb; sourceTree = "<group>"; };
+		A2000000000000000000D003 /* loki-box.glb */ = {isa = PBXFileReference; lastKnownFileType = file; path = CometModels/loki-box.glb; sourceTree = "<group>"; };
+		A2000000000000000000D004 /* thor-box.glb */ = {isa = PBXFileReference; lastKnownFileType = file; path = CometModels/thor-box.glb; sourceTree = "<group>"; };
+		A2000000000000000000D005 /* magneto-box.glb */ = {isa = PBXFileReference; lastKnownFileType = file; path = CometModels/magneto-box.glb; sourceTree = "<group>"; };
+		A2000000000000000000D006 /* fantastic-four-box.glb */ = {isa = PBXFileReference; lastKnownFileType = file; path = CometModels/fantastic-four-box.glb; sourceTree = "<group>"; };
+		A2000000000000000000C011 /* CometDrop3D.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometDrop3D.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -188,6 +250,27 @@
 				A20000000000000000000027 /* StapleStudioView.swift */,
 				A20000000000000000000028 /* SearchView.swift */,
 				A20000000000000000000029 /* StoresView.swift */,
+				A2000000000000000000E002 /* ProfileSections.swift */,
+				A2000000000000000000F201 /* PalmonasPOP.swift */,
+				A2000000000000000000F202 /* PalmonasPOPSteps.swift */,
+				A2000000000000000000C014 /* CometVenue.swift */,
+				A2000000000000000000C012 /* CometComic.swift */,
+				A2000000000000000000C013 /* CometPortal.swift */,
+				A2000000000000000000C001 /* CometDropConfig.swift */,
+				A2000000000000000000C002 /* CometDropSchedule.swift */,
+				A2000000000000000000C003 /* CometDropService.swift */,
+				A2000000000000000000C004 /* CometDropAnalytics.swift */,
+				A2000000000000000000C005 /* CometDropStore.swift */,
+				A2000000000000000000C006 /* CometDropComponents.swift */,
+				A2000000000000000000C007 /* CometDropLanding.swift */,
+				A2000000000000000000C008 /* CometDropBoxes.swift */,
+				A2000000000000000000C009 /* CometDropPDP.swift */,
+				A2000000000000000000C010 /* CometDropPass.swift */,
+				A2000000000000000000F203 /* PalmonasPOPCampaign.swift */,
+				A2000000000000000000E001 /* ProfileView.swift */,
+				A2000000000000000000F101 /* YearOutStory.swift */,
+				A2000000000000000000F102 /* YearOutGameView.swift */,
+				A2000000000000000000F103 /* YearOutGame.html */,
 				A2000000000000000000000FC /* LookFocusView.swift */,
 				A2000000000000000000000FD /* StapleShelfView.swift */,
 				A2000000000000000000001A0 /* EditDiscoverySections.swift */,
@@ -220,6 +303,13 @@
 				A200000000000000000000F2 /* TryOnView.swift */,
 				A200000000000000000000F3 /* galli_story.mp4 */,
 				B20000000000000000000002 /* tick.json */,
+				A2000000000000000000D001 /* doctor-doom-box.glb */,
+				A2000000000000000000D002 /* black-panther-box.glb */,
+				A2000000000000000000D003 /* loki-box.glb */,
+				A2000000000000000000D004 /* thor-box.glb */,
+				A2000000000000000000D005 /* magneto-box.glb */,
+				A2000000000000000000D006 /* fantastic-four-box.glb */,
+				A2000000000000000000C011 /* CometDrop3D.swift */,
 				A20000000000000000000003 /* Assets.xcassets */,
 				A40000000000000000000005 /* Fonts */,
 				A40000000000000000000004 /* Preview Content */,
@@ -253,6 +343,9 @@
 				A20000000000000000000033 /* BeVietnamPro-Bold.ttf */,
 				A20000000000000000000034 /* BeVietnamPro-ExtraBold.ttf */,
 				A20000000000000000000035 /* Anton-Regular.ttf */,
+				A2000000000000000000D101 /* OdibeeSans-Regular.ttf */,
+				A2000000000000000000D202 /* Philosopher-Italic.ttf */,
+				A2000000000000000000D201 /* Philosopher-Regular.ttf */,
 				A20000000000000000000036 /* DMSerifDisplay-Italic.ttf */,
 				A20000000000000000000038 /* PlayfairDisplay.ttf */,
 				A20000000000000000000039 /* PlayfairDisplay-Italic.ttf */,
@@ -341,6 +434,12 @@
 				A100000000000000000000F3 /* galli_story.mp4 in Resources */,
 				A100000000000000000001B2 /* spdp_discount.gif in Resources */,
 				B10000000000000000000002 /* tick.json in Resources */,
+				A1000000000000000000D001 /* doctor-doom-box.glb in Resources */,
+				A1000000000000000000D002 /* black-panther-box.glb in Resources */,
+				A1000000000000000000D003 /* loki-box.glb in Resources */,
+				A1000000000000000000D004 /* thor-box.glb in Resources */,
+				A1000000000000000000D005 /* magneto-box.glb in Resources */,
+				A1000000000000000000D006 /* fantastic-four-box.glb in Resources */,
 				A10000000000000000000030 /* BeVietnamPro-Regular.ttf in Resources */,
 				A100000000000000000001C6 /* BeVietnamPro-Italic.ttf in Resources */,
 				A10000000000000000000031 /* BeVietnamPro-Medium.ttf in Resources */,
@@ -348,6 +447,10 @@
 				A10000000000000000000033 /* BeVietnamPro-Bold.ttf in Resources */,
 				A10000000000000000000034 /* BeVietnamPro-ExtraBold.ttf in Resources */,
 				A10000000000000000000035 /* Anton-Regular.ttf in Resources */,
+				A1000000000000000000D101 /* OdibeeSans-Regular.ttf in Resources */,
+				A1000000000000000000D202 /* Philosopher-Italic.ttf in Resources */,
+				A1000000000000000000D201 /* Philosopher-Regular.ttf in Resources */,
+				A1000000000000000000F103 /* YearOutGame.html in Resources */,
 				A10000000000000000000036 /* DMSerifDisplay-Italic.ttf in Resources */,
 				A10000000000000000000038 /* PlayfairDisplay.ttf in Resources */,
 				A10000000000000000000039 /* PlayfairDisplay-Italic.ttf in Resources */,
@@ -382,6 +485,27 @@
 				A10000000000000000000027 /* StapleStudioView.swift in Sources */,
 				A10000000000000000000028 /* SearchView.swift in Sources */,
 				A10000000000000000000029 /* StoresView.swift in Sources */,
+				A1000000000000000000E002 /* ProfileSections.swift in Sources */,
+				A1000000000000000000F201 /* PalmonasPOP.swift in Sources */,
+				A1000000000000000000F202 /* PalmonasPOPSteps.swift in Sources */,
+				A1000000000000000000C014 /* CometVenue.swift in Sources */,
+				A1000000000000000000C012 /* CometComic.swift in Sources */,
+				A1000000000000000000C013 /* CometPortal.swift in Sources */,
+				A1000000000000000000C001 /* CometDropConfig.swift in Sources */,
+				A1000000000000000000C002 /* CometDropSchedule.swift in Sources */,
+				A1000000000000000000C003 /* CometDropService.swift in Sources */,
+				A1000000000000000000C004 /* CometDropAnalytics.swift in Sources */,
+				A1000000000000000000C005 /* CometDropStore.swift in Sources */,
+				A1000000000000000000C006 /* CometDropComponents.swift in Sources */,
+				A1000000000000000000C007 /* CometDropLanding.swift in Sources */,
+				A1000000000000000000C008 /* CometDropBoxes.swift in Sources */,
+				A1000000000000000000C009 /* CometDropPDP.swift in Sources */,
+				A1000000000000000000C010 /* CometDropPass.swift in Sources */,
+				A1000000000000000000C011 /* CometDrop3D.swift in Sources */,
+				A1000000000000000000F203 /* PalmonasPOPCampaign.swift in Sources */,
+				A1000000000000000000E001 /* ProfileView.swift in Sources */,
+				A1000000000000000000F101 /* YearOutStory.swift in Sources */,
+				A1000000000000000000F102 /* YearOutGameView.swift in Sources */,
 				A1000000000000000000000FC /* LookFocusView.swift in Sources */,
 				A1000000000000000000000FD /* StapleShelfView.swift in Sources */,
 				A1000000000000000000001A0 /* EditDiscoverySections.swift in Sources */,

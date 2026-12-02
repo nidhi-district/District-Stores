@@ -758,6 +758,7 @@ struct DistrictHomeView: View {
     @State private var wentDeep = false
     @State private var lastPeek = Date.distantPast
     @State private var peekTask: Task<Void, Never>?
+    @State private var yearOut: YearOutOpening?
 
     private var atHub: Bool { location == arrival.hub.name }
 
@@ -794,6 +795,10 @@ struct DistrictHomeView: View {
                 HomeSpotlight()
                 continueSection
                 HomeRails(openStores: openStores)
+                YearOutPoster { yearOut = YearOutOpening() }
+                    .zoomSource(id: YearOutOpening.transitionID, in: zoom)
+                    .padding(.horizontal, R.spacingSpace16)
+                    .padding(.top, R.spacingSpace8)
             }
             .padding(.bottom, R.spacingSpace48)
         }
@@ -824,6 +829,20 @@ struct DistrictHomeView: View {
         // }
         .background(alignment: .top) { DistrictTopWash() }
         .background(M.backgroundPrimary.ignoresSafeArea())
+        .readerCover(item: $yearOut) { _ in
+            YearOutExperience { yearOut = nil }
+                // Swipes belong to the walk and the story, which each have their own way out.
+                .interactiveDismissDisabled()
+                .preferredColorScheme(.dark)
+                .zoomTransition(id: YearOutOpening.transitionID, in: zoom)
+        }
+        .task {
+            let wantsGame = YearOutGameDebug.wantedAtLaunch()
+            guard YearOutOpening.wantedAtLaunch() || wantsGame else { return }
+            // Presenting during the first layout is dropped, so it waits for the splash to clear.
+            try? await Task.sleep(for: .seconds(1.8))
+            yearOut = YearOutOpening()
+        }
     }
 
     // MARK: Curtain

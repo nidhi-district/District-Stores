@@ -1,0 +1,62 @@
+@font-face { font-family: Anton; src: url('../../MyApp/Fonts/Anton-Regular.ttf') format('truetype'); font-display: block; }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 600; src: url('../../MyApp/Fonts/BeVietnamPro-SemiBold.ttf') format('truetype'); font-display: block; }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 700; src: url('../../MyApp/Fonts/BeVietnamPro-Bold.ttf') format('truetype'); font-display: block; }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 800; src: url('../../MyApp/Fonts/BeVietnamPro-ExtraBold.ttf') format('truetype'); font-display: block; }
+
+:root {
+  --ground: #131316;
+  --surface: #1e1e20;
+  --raised: #2c2c2e;
+  --text: #f7f7f7;
+  --muted: #a5a5ac;
+  --purple: #8870ff;
+  --lilac: #bcaefe;
+  --deep: #160d3b;
+  --top: env(safe-area-inset-top, 0px);
+  --bottom: env(safe-area-inset-bottom, 0px);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
+html, body, #root { height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--ground); }
+body { color: var(--text); font: 600 15px/1.35 'Be Vietnam Pro', system-ui, sans-serif; -webkit-user-select: none; user-select: none; -webkit-text-size-adjust: 100%; -webkit-touch-callout: none; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--lilac); outline-offset: 2px; }
+
+.surface { position: fixed; inset: 0; touch-action: none; overflow: hidden; }
+.surface canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.top { position: absolute; inset: 0 0 auto; padding: calc(var(--top) + 10px) 16px 0; pointer-events: none; }
+.progress { height: 3px; border-radius: 3px; overflow: hidden; background: rgb(247 247 247 / .22); }
+.progress i { display: block; height: 100%; border-radius: 3px; background: var(--text); transform: scaleX(0); transform-origin: left center; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+.round { pointer-events: auto; flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: rgb(30 30 32 / .86); }
+.round:active { background: var(--raised); }
+
+.playing { flex: 0 1 auto; min-width: 0; height: 32px; display: flex; align-items: center; gap: 8px; padding: 0 12px; border-radius: 16px; background: rgb(30 30 32 / .86); font-size: 12px; color: var(--muted); }
+.playing span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.playing strong { color: var(--text); font-weight: 700; }
+.playing i { flex: none; display: flex; align-items: flex-end; gap: 2px; height: 12px; }
+.playing b { width: 2.5px; height: 100%; border-radius: 2px; background: var(--lilac); transform-origin: bottom; animation: level 1s ease-in-out infinite; }
+.playing b:nth-child(2) { animation-delay: -.35s; }
+.playing b:nth-child(3) { animation-delay: -.7s; }
+@keyframes level { 0%, 100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+
+.hint { position: absolute; left: 0; right: 0; bottom: calc(var(--bottom) + 28px); display: flex; flex-direction: column; align-items: center; gap: 2px; color: var(--text); font-size: 14px; pointer-events: none; visibility: hidden; transform: translateY(calc(var(--bottom) + 120px)); transition: transform .6s cubic-bezier(.2, .8, .2, 1), visibility 0s linear .6s; }
+.hint.show { visibility: visible; transform: none; transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
+.hint.show svg { animation: nudge 1.5s ease-in-out infinite; }
+@keyframes nudge { 0%, 100% { transform: translateY(3px); } 50% { transform: translateY(-4px); } }
+
+.actions { position: absolute; left: 16px; right: 16px; bottom: calc(var(--bottom) + 16px); display: grid; gap: 8px; transform: translateY(calc(var(--bottom) + 190px)); transition: transform .7s cubic-bezier(.2, .8, .2, 1) .5s; }
+.actions.show { transform: none; }
+.actions:not(.show) { transition-delay: 0s; pointer-events: none; }
+.actions button { height: 50px; border-radius: 14px; font-size: 16px; font-weight: 700; }
+.primary { background: var(--text); color: var(--ground); }
+.primary:active { background: var(--lilac); }
+.secondary { background: rgb(30 30 32 / .92); color: var(--text); }
+.secondary:active { background: var(--raised); }
+
+@media (prefers-reduced-motion: reduce) {
+  .playing b, .hint.show svg { animation: none; }
+}

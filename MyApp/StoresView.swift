@@ -17,6 +17,13 @@ struct StoresView: View {
     @State private var occasion: OccasionEdit? = StoresView.launchOccasion
     @State private var mallVisit: MallVisit? = StoresView.launchMall
     @State private var tryingOn = false
+    @State private var profile: ProfilePresentation? = StoresView.launchProfile
+    @State private var pop: POPPresentation? = StoresView.launchPOP
+    @State private var comet: CometDropPresentation? = StoresView.launchComet
+    /// Which header banner is showing: the Comet Secret Drop first when its flag is on, then Palmonas POP, then virtual try-on.
+    @State private var heroPage: Int? = 0
+    /// Read once per Stores visit; the Secret Drop is behind a flag that's off by default (see CometDropFeature).
+    private let showsComet = CometDropFeature.isEnabled
     @Namespace private var dropZoom
 
     /// Where the floating header ends, and whether the page has moved under it / the store filters have reached it.
@@ -28,6 +35,33 @@ struct StoresView: View {
 
     private let locations = ["International Tech Park", "Vatika City", "Golf Course Extension Road", "Cyberhub, DLF Phase 2"]
     private static let page = "storesPage"
+
+    /// Debug builds accept `-openProfile` to open the profile menu, or `-openProfile full` for the full profile.
+    private static var launchProfile: ProfilePresentation? {
+        #if DEBUG
+        let args = ProcessInfo.processInfo.arguments
+        if let i = args.firstIndex(of: "-openProfile") {
+            return ProfilePresentation(startsExpanded: i + 1 < args.count && args[i + 1] == "full")
+        }
+        #endif
+        return nil
+    }
+
+    /// Debug builds accept `-openPOP` to open the Palmonas POP sign-up (add `-popStep <step>` to jump ahead).
+    private static var launchPOP: POPPresentation? {
+        #if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("-openPOP") { return POPPresentation() }
+        #endif
+        return nil
+    }
+
+    /// Debug builds accept `-openComet` to open the Comet Secret Drop (with its flag on; more options on CometDropStore.makeDefault).
+    private static var launchComet: CometDropPresentation? {
+        #if DEBUG
+        if CometDropFeature.isEnabled, ProcessInfo.processInfo.arguments.contains("-openComet") { return CometDropPresentation() }
+        #endif
+        return nil
+    }
 
     /// Debug builds accept `-openProductDrops` to open straight on the product drops flow.
     private static var launchProductDrops: ProductDropsPresentation? {
@@ -100,7 +134,7 @@ struct StoresView: View {
     var body: some View {
         ScrollView(.vertical) {
             VStack(spacing: R.spacingSpace0) {
-                tryOnHero
+                heroCarousel
                     // The header turns into a frosted bar once the hero has gone under it.
                     .onGeometryChange(for: CGFloat.self) { $0.frame(in: .named(Self.page)).maxY } action: { y in
                         let scrolled = y < headerBottom + R.spacingSpace24
@@ -157,6 +191,9 @@ struct StoresView: View {
             ProductDropsView().zoomTransition(id: "product-drops", in: dropZoom)
         }
         .readerCover(item: $storePage) { StoreDetailView(detail: $0) }
+        .readerCover(item: $profile) { ProfileView(startsExpanded: $0.startsExpanded) }
+        .readerCover(item: $pop) { _ in PalmonasPOPView() }
+        .readerCover(item: $comet) { _ in CometDropView() }
         .readerCover(item: $occasion) { OccasionGalleryView(edit: $0) }
         .readerCover(item: $mallVisit) { MallDiscoveryView(visit: $0) }
         .readerCover(item: $product) { p in
@@ -168,6 +205,47 @@ struct StoresView: View {
     }
 
     // MARK: Hero
+
+    /// The header banners, paged: the Comet Secret Drop (when its flag is on), Palmonas POP, then virtual try-on.
+    private var heroCarousel: some View {
+        let first = showsComet ? 1 : 0
+        return ScrollView(.horizontal) {
+            HStack(spacing: R.spacingSpace0) {
+                if showsComet {
+                    CometDropBanner(drop: heroDrop) {
+                        // No slide-up: the Secret Drop opens through its own portal over this page.
+                        var t = Transaction()
+                        t.disablesAnimations = true
+                        withTransaction(t) { comet = CometDropPresentation() }
+                    }
+                        .containerRelativeFrame(.horizontal)
+                        .id(0)
+                }
+                PalmonasPOPBanner(drop: heroDrop) { pop = POPPresentation() }
+                    .containerRelativeFrame(.horizontal)
+                    .id(first)
+                tryOnHero
+                    .containerRelativeFrame(.horizontal)
+                    .id(first + 1)
+            }
+            .scrollTargetLayout()
+        }
+        .scrollTargetBehavior(.paging)
+        .scrollIndicators(.hidden)
+        .scrollPosition(id: $heroPage)
+        .overlay(alignment: .bottom) {
+            HStack(spacing: 6) {
+                ForEach(0..<(showsComet ? 3 : 2), id: \.self) { i in
+                    Capsule()
+                        .fill(Color.white.opacity((heroPage ?? 0) == i ? 0.95 : 0.35))
+                        .frame(width: (heroPage ?? 0) == i ? 16 : 6, height: 6)
+                }
+            }
+            .animation(.snappy, value: heroPage)
+            .padding(.bottom, R.spacingSpace12)
+            .accessibilityHidden(true)
+        }
+    }
 
     /// "Introducing virtual try-on": full-bleed artwork (copy and "Get started" pill baked in) with rounded bottom
     /// corners; an invisible button over the pill opens try-on.
@@ -189,7 +267,8 @@ struct StoresView: View {
 
     private var floatingHeader: some View {
         VStack(spacing: R.spacingSpace0) {
-            TabHeader(title: "Stores", location: $location, locations: locations, avatar: "sh_avatar")
+            TabHeader(title: "Stores", location: $location, locations: locations, avatar: "sh_avatar",
+                      onProfile: { profile = ProfilePresentation() })
                 .onGeometryChange(for: CGFloat.self) { $0.frame(in: .named(Self.page)).maxY } action: { headerBottom = $0 }
                 .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).minY } action: { headerTop = $0 }
             if filtersStuck {
@@ -505,6 +584,11 @@ struct StoresView: View {
     }
 }
 
+/// Opens the Palmonas POP sign-up.
+struct POPPresentation: Identifiable {
+    let id = UUID()
+}
+
 private enum OfferFilter { case all, inStore, district }
 private enum StoreSort: String, CaseIterable { case relevance = "Relevance", distance = "Distance", name = "Name" }
 
@@ -600,6 +684,8 @@ struct TabHeader: View {
     var showsHomeButton = true
     /// A profile picture (with its ring) in place of the initial.
     var avatar: String? = nil
+    /// Opens the profile from the avatar.
+    var onProfile: () -> Void = {}
     @Environment(\.districtHomeAction) private var goHome
 
     var body: some View {
@@ -636,7 +722,7 @@ struct TabHeader: View {
 
             Spacer(minLength: 0)
 
-            Button {} label: {
+            Button(action: onProfile) {
                 Group {
                     if let avatar {
                         Image(avatar)

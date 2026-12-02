@@ -12,9 +12,11 @@ enum BackstageFonts {
     static let faces = [
         "BeVietnamPro-Regular", "BeVietnamPro-Medium", "BeVietnamPro-SemiBold", "BeVietnamPro-Bold", "BeVietnamPro-ExtraBold", "BeVietnamPro-Italic",
         // Magazine accent faces: the cover-style section opener and the pull quote.
-        "Anton-Regular", "DMSerifDisplay-Italic", "PlayfairDisplay", "PlayfairDisplay-Italic",
+        "Anton-Regular", "OdibeeSans-Regular", "DMSerifDisplay-Italic", "PlayfairDisplay", "PlayfairDisplay-Italic",
         // The Vogue-styled Explore tab's newsprint faces.
         "BodoniModa", "BodoniModa-Italic", "Inter", "SourceSerif4", "SourceSerif4-Italic", "Figtree",
+        // Palmonas POP headings.
+        "Philosopher-Regular", "Philosopher-Italic",
     ]
 
     /// Registers the bundled faces for this process. Call once at launch.

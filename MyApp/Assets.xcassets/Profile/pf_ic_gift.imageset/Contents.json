@@ -1,0 +1,7 @@
+{
+  "images" : [
+    { "filename" : "pf_ic_gift.svg", "idiom" : "universal" }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 },
+  "properties" : { "preserves-vector-representation" : true }
+}
