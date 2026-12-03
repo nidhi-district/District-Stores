@@ -758,7 +758,7 @@ struct DistrictHomeView: View {
     @State private var wentDeep = false
     @State private var lastPeek = Date.distantPast
     @State private var peekTask: Task<Void, Never>?
-    @State private var yearOut: YearOutOpening?
+    @State private var wrap: DistrictWrapOpening?
 
     private var atHub: Bool { location == arrival.hub.name }
 
@@ -795,8 +795,8 @@ struct DistrictHomeView: View {
                 HomeSpotlight()
                 continueSection
                 HomeRails(openStores: openStores)
-                YearOutPoster { yearOut = YearOutOpening() }
-                    .zoomSource(id: YearOutOpening.transitionID, in: zoom)
+                DistrictWrapPoster { wrap = DistrictWrapOpening() }
+                    .zoomSource(id: DistrictWrapOpening.transitionID, in: zoom)
                     .padding(.horizontal, R.spacingSpace16)
                     .padding(.top, R.spacingSpace8)
             }
@@ -829,19 +829,18 @@ struct DistrictHomeView: View {
         // }
         .background(alignment: .top) { DistrictTopWash() }
         .background(M.backgroundPrimary.ignoresSafeArea())
-        .readerCover(item: $yearOut) { _ in
-            YearOutExperience { yearOut = nil }
-                // Swipes belong to the walk and the story, which each have their own way out.
+        .readerCover(item: $wrap) { _ in
+            DistrictWrapView { wrap = nil }
+                // Taps and holds belong to the story, which has its own close button.
                 .interactiveDismissDisabled()
                 .preferredColorScheme(.dark)
-                .zoomTransition(id: YearOutOpening.transitionID, in: zoom)
+                .zoomTransition(id: DistrictWrapOpening.transitionID, in: zoom)
         }
         .task {
-            let wantsGame = YearOutGameDebug.wantedAtLaunch()
-            guard YearOutOpening.wantedAtLaunch() || wantsGame else { return }
+            guard DistrictWrapOpening.wantedAtLaunch() else { return }
             // Presenting during the first layout is dropped, so it waits for the splash to clear.
             try? await Task.sleep(for: .seconds(1.8))
-            yearOut = YearOutOpening()
+            wrap = DistrictWrapOpening()
         }
     }
 
@@ -1278,7 +1277,8 @@ enum HomeData {
         let title: String
         let line: String
         let art: String
-        let tint: Color
+        let tintHex: UInt32
+        var tint: Color { Color(hex: tintHex) }
     }
 
     struct Spot: Identifiable {
@@ -1304,18 +1304,18 @@ enum HomeData {
                             "Cyberhub, DLF Phase 2": "DLF Cyber City, Gurugram"]
 
     static let topRow = [
-        Tile(title: "Dining", line: "Eat out & save", art: "home_ic_dining", tint: Color(hex: 0xE5534B)),
-        Tile(title: "Movies", line: "Grab best seats", art: "home_ic_movies", tint: Color(hex: 0x5B50E0)),
-        Tile(title: "Events", line: "Buy tickets", art: "home_ic_events", tint: Color(hex: 0xC9A227)),
+        Tile(title: "Dining", line: "Eat out & save", art: "home_ic_dining", tintHex: 0xE5534B),
+        Tile(title: "Movies", line: "Grab best seats", art: "home_ic_movies", tintHex: 0x5B50E0),
+        Tile(title: "Events", line: "Buy tickets", art: "home_ic_events", tintHex: 0xC9A227),
     ]
-    static let stores = Tile(title: "Stores", line: "Shop in-store", art: "home_ic_stores", tint: Color(hex: 0x1FB5A8))
+    static let stores = Tile(title: "Stores", line: "Shop in-store", art: "home_ic_stores", tintHex: 0x1FB5A8)
     static let middleRow = [
-        Tile(title: "Activities", line: "Try fun outings", art: "home_ic_activities", tint: Color(hex: 0xC56BD1)),
-        Tile(title: "Play", line: "Book courts", art: "home_ic_play", tint: Color(hex: 0x2FBF71)),
+        Tile(title: "Activities", line: "Try fun outings", art: "home_ic_activities", tintHex: 0xC56BD1),
+        Tile(title: "Play", line: "Book courts", art: "home_ic_play", tintHex: 0x2FBF71),
     ]
     static let wideRow = [
-        Tile(title: "Comedy", line: "Catch stand-ups", art: "home_ic_comedy", tint: Color(hex: 0xE8A33D)),
-        Tile(title: "Salons", line: "Book appointment", art: "home_ic_salons", tint: Color(hex: 0x8A63E6)),
+        Tile(title: "Comedy", line: "Catch stand-ups", art: "home_ic_comedy", tintHex: 0xE8A33D),
+        Tile(title: "Salons", line: "Book appointment", art: "home_ic_salons", tintHex: 0x8A63E6),
     ]
 
     static let spots = [

@@ -49,7 +49,11 @@
 		A1000000000000000000E001 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000E001 /* ProfileView.swift */; };
 		A1000000000000000000F101 /* YearOutStory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F101 /* YearOutStory.swift */; };
 		A1000000000000000000F102 /* YearOutGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F102 /* YearOutGameView.swift */; };
-		A1000000000000000000F103 /* YearOutGame.html in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F103 /* YearOutGame.html */; };
+		A1000000000000000000F104 /* DistrictWrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F104 /* DistrictWrap.swift */; };
+		A1000000000000000000F105 /* DistrictWrap.html in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F105 /* DistrictWrap.html */; };
+		A1000000000000000000F108 /* DistrictRewind.html in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F108 /* DistrictRewind.html */; };
+		A1000000000000000000F109 /* DistrictRewindBanner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F109 /* DistrictRewindBanner.jpg */; };
+		A1000000000000000000F106 /* DistrictRewindCover.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000F106 /* DistrictRewindCover.jpg */; };
 		A10000000000000000000030 /* BeVietnamPro-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000030 /* BeVietnamPro-Regular.ttf */; };
 		A100000000000000000001C6 /* BeVietnamPro-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A200000000000000000001C6 /* BeVietnamPro-Italic.ttf */; };
 		A10000000000000000000031 /* BeVietnamPro-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000031 /* BeVietnamPro-Medium.ttf */; };
@@ -153,6 +157,11 @@
 		A2000000000000000000F101 /* YearOutStory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YearOutStory.swift; sourceTree = "<group>"; };
 		A2000000000000000000F102 /* YearOutGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YearOutGameView.swift; sourceTree = "<group>"; };
 		A2000000000000000000F103 /* YearOutGame.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = YearOutGame.html; sourceTree = "<group>"; };
+		A2000000000000000000F104 /* DistrictWrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistrictWrap.swift; sourceTree = "<group>"; };
+		A2000000000000000000F105 /* DistrictWrap.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = DistrictWrap.html; sourceTree = "<group>"; };
+		A2000000000000000000F108 /* DistrictRewind.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = DistrictRewind.html; sourceTree = "<group>"; };
+		A2000000000000000000F109 /* DistrictRewindBanner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = DistrictRewindBanner.jpg; sourceTree = "<group>"; };
+		A2000000000000000000F106 /* DistrictRewindCover.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = DistrictRewindCover.jpg; sourceTree = "<group>"; };
 		A20000000000000000000030 /* BeVietnamPro-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BeVietnamPro-Regular.ttf"; sourceTree = "<group>"; };
 		A200000000000000000001C6 /* BeVietnamPro-Italic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BeVietnamPro-Italic.ttf"; sourceTree = "<group>"; };
 		A20000000000000000000031 /* BeVietnamPro-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BeVietnamPro-Medium.ttf"; sourceTree = "<group>"; };
@@ -271,6 +280,11 @@
 				A2000000000000000000F101 /* YearOutStory.swift */,
 				A2000000000000000000F102 /* YearOutGameView.swift */,
 				A2000000000000000000F103 /* YearOutGame.html */,
+				A2000000000000000000F104 /* DistrictWrap.swift */,
+				A2000000000000000000F105 /* DistrictWrap.html */,
+				A2000000000000000000F108 /* DistrictRewind.html */,
+				A2000000000000000000F109 /* DistrictRewindBanner.jpg */,
+				A2000000000000000000F106 /* DistrictRewindCover.jpg */,
 				A2000000000000000000000FC /* LookFocusView.swift */,
 				A2000000000000000000000FD /* StapleShelfView.swift */,
 				A2000000000000000000001A0 /* EditDiscoverySections.swift */,
@@ -423,6 +437,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A1000000000000000000F105 /* DistrictWrap.html in Resources */,
+				A1000000000000000000F108 /* DistrictRewind.html in Resources */,
+				A1000000000000000000F109 /* DistrictRewindBanner.jpg in Resources */,
+				A1000000000000000000F106 /* DistrictRewindCover.jpg in Resources */,
 				A10000000000000000000042 /* BodoniModa.ttf in Resources */,
 				A10000000000000000000043 /* BodoniModa-Italic.ttf in Resources */,
 				A10000000000000000000044 /* Inter.ttf in Resources */,
@@ -450,7 +468,6 @@
 				A1000000000000000000D101 /* OdibeeSans-Regular.ttf in Resources */,
 				A1000000000000000000D202 /* Philosopher-Italic.ttf in Resources */,
 				A1000000000000000000D201 /* Philosopher-Regular.ttf in Resources */,
-				A1000000000000000000F103 /* YearOutGame.html in Resources */,
 				A10000000000000000000036 /* DMSerifDisplay-Italic.ttf in Resources */,
 				A10000000000000000000038 /* PlayfairDisplay.ttf in Resources */,
 				A10000000000000000000039 /* PlayfairDisplay-Italic.ttf in Resources */,
@@ -506,6 +523,7 @@
 				A1000000000000000000E001 /* ProfileView.swift in Sources */,
 				A1000000000000000000F101 /* YearOutStory.swift in Sources */,
 				A1000000000000000000F102 /* YearOutGameView.swift in Sources */,
+				A1000000000000000000F104 /* DistrictWrap.swift in Sources */,
 				A1000000000000000000000FC /* LookFocusView.swift in Sources */,
 				A1000000000000000000000FD /* StapleShelfView.swift in Sources */,
 				A1000000000000000000001A0 /* EditDiscoverySections.swift in Sources */,

@@ -1,3 +1,6 @@
+// District Wrap (old "Your Year Out" story and 3D walk) is commented out.
+// It was replaced by DistrictWrap.swift + DistrictWrap.html, rebuilt from scratch.
+/*
 import AVFoundation
 import LinkPresentation
 import SwiftUI
@@ -464,3 +467,5 @@ enum YearOutGameDebug {
         #endif
     }
 }
+
+*/
